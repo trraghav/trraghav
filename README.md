@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I move databases to Postgres, integrate the systems around it, and build AI that runs on it. I share hands-on demonstrations and technical write-ups.
+I move databases to Postgres, integrate the systems around it, and build AI that runs on it, with data sovereignty in mind. I share hands-on demonstrations and technical write-ups.
 
 | AI on Postgres | Migrations | Integration |
 |:--|:--|:--|
