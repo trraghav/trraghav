@@ -1,19 +1,17 @@
-### Hey, I'm Raghav.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Databases in my roots, AI in my craft. Raghav. Postgres since 2009, databases since 2000.">
+</picture>
+</p>
 
-**Databases in my roots, AI in my craft.**
+I move databases to Postgres, integrate the systems around it, and build AI that runs on it. I test what actually works in production, then share it.
 
-I move databases to Postgres, integrate the systems around it, and build AI that runs on it.
+| AI on Postgres | Migrations | Integration |
+|:--|:--|:--|
+| Knowledge bases, semantic search, agent memory, and models served on GPUs | To Postgres from six other engines, relational and NoSQL | Models, agents, identity and pipelines: on-premises, in the cloud or air-gapped |
 
-**What I work on**
-- **AI on Postgres:** knowledge bases, semantic search, agent memory, and models served on GPUs
-- **Migrations:** to Postgres from six other engines, relational and NoSQL
-- **Integration:** connecting models, agents, identity and pipelines, on-premises, in the cloud or air-gapped
+**Featured work:** [EDB Postgres AI Blueprints](https://github.com/EnterpriseDB/pgai-blueprints), validated reference architectures for AI on Postgres. Core contributor and designer.
 
-**Tools here**
-- [change_obj_ownership](https://github.com/trraghav/change_obj_ownership): change the owner of every object in a Postgres schema
-- [extract_oracleddl_anyversion](https://github.com/trraghav/extract_oracleddl_anyversion): extract DDL from any Oracle version for a migration
-- [efm-pgpool-hooks](https://github.com/trraghav/efm-pgpool-hooks): keep Pgpool in step with EDB Failover Manager
-
-**Find me**
-- Website: [raghavt.blog](https://raghavt.blog)
-- YouTube: [Ground Truth with Raghav](https://www.youtube.com/@GroundTruthWithRaghav)
+<a href="https://raghavt.blog"><img src="assets/btn-blog.png" height="44" alt="Read the blog"></a>&nbsp;
+<a href="https://www.youtube.com/@GroundTruthWithRaghav"><img src="assets/btn-youtube.png" height="44" alt="Watch on YouTube"></a>
