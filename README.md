@@ -16,3 +16,6 @@ I move databases to Postgres, integrate the systems around it, and build AI that
 <a href="https://raghavt.blog"><img src="assets/btn-blog.png" height="44" alt="Read the blog"></a>&nbsp;
 <a href="https://www.youtube.com/@GroundTruthWithRaghav"><img src="assets/btn-youtube.png" height="44" alt="Watch on YouTube"></a>&nbsp;
 <a href="https://raghavt.blog/support"><img src="assets/btn-support.png" height="44" alt="Support my work"></a>
+
+
+<sub>Photo, logo and banner © Raghavendra Rao, all rights reserved.</sub>
